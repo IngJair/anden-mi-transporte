@@ -1,4 +1,4 @@
 if(import.meta.env.PROD && 'serviceWorker' in navigator){
-  window.addEventListener('load',()=>{void navigator.serviceWorker.register('/pilot-sw.js').catch(()=>{})});
+  window.addEventListener('load',()=>{void navigator.serviceWorker.register('./pilot-sw.js').catch(()=>{})});
 }
 

@@ -1,5 +1,9 @@
 # Andén · Mi Transporte
 
+**[Abrir Andén en el navegador](https://ingjair.github.io/anden-mi-transporte/)**
+
+Entra desde el celular o la computadora sin instalar programas ni iniciar sesión. Para probar un viaje, busca «Municipalidad», selecciona el paradero de salida y pulsa **Elegir viaje**.
+
 Aplicación móvil en Ionic React para consultar rutas de buses, paraderos y tiempos estimados de llegada en Los Olivos. Usa una flota simulada y un asistente local para la presentación del proyecto.
 
 ## Ejecutar en Windows
